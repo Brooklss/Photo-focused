@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Focus | Photo-Forward Dining</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<header class="hero" id="home">
+		<nav class="site-nav" aria-label="Primary navigation">
+			<a class="brand" href="#home">Focus</a>
+			<button class="nav-toggle" aria-expanded="false" aria-controls="site-links">
+				<span class="sr-only">Toggle menu</span>
+				<span class="nav-toggle__line"></span>
+				<span class="nav-toggle__line"></span>
+				<span class="nav-toggle__line"></span>
+			</button>
+			<ul class="site-links" id="site-links">
+				<li><a href="#menu">Menu</a></li>
+				<li><a href="#flights">Flights</a></li>
+				<li><a href="#contact">Visit</a></li>
+			</ul>
+		</nav>
+		<div class="hero-content">
+			<span class="eyebrow">Photo-Focused Fare</span>
+			<h1>Minimal plates, maximal light.</h1>
+			<p>Seasonal dishes plated for the lens and crafted for the palate. Glide through the gallery to choose tonight’s moment.</p>
+			<a class="cta" href="#menu">View the menu</a>
+		</div>
+	</header>
+
+	<main>
+		<section class="menu-gallery" id="menu">
+			<div class="section-heading">
+				<span class="eyebrow">Seasonal Collection</span>
+				<h2>Menu Highlights</h2>
+				<p>Curated courses inspired by the golden hour. Each plate is staged to delight the eye before it reaches the table.</p>
+			</div>
+			<div class="menu-controls">
+				<label class="sr-only" for="menu-search">Search the menu</label>
+				<div class="search-field">
+					<input type="search" id="menu-search" name="menu-search" placeholder="Search dishes, ingredients, or moods" autocomplete="off">
+				</div>
+			</div>
+			<div class="menu-empty" role="status" aria-live="polite" hidden>No dishes match this search. Clear the field to view the full menu.</div>
+			<div class="menu-category" data-category="Luminous Beginnings">
+				<div class="category-header">
+					<h3>Luminous Beginnings</h3>
+					<p>Small plates composed for the opening frame of the evening.</p>
+				</div>
+				<div class="menu-grid">
+					<article class="menu-card" data-name="Smoked Beet Mosaic" data-category="Luminous Beginnings" data-tags="beet, juniper, chèvre, vegetarian">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Smoked beets plated with edible flowers and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Luminous Beginnings</span>
+									<h3>Smoked Beet Mosaic</h3>
+									<p>Charred beets, juniper ash, chèvre, micro sorrel.</p>
+								</div>
+								<span class="price">ETB 980</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Shiso Garden Dumpling" data-category="Luminous Beginnings" data-tags="dumpling, shiso, steam, citrus">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1200&q=80" alt="Steamed dumplings garnished with herbs and edible flowers">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Luminous Beginnings</span>
+									<h3>Shiso Garden Dumpling</h3>
+									<p>Hand-folded dumplings, shiso vapor, raked citrus salt.</p>
+								</div>
+								<span class="price">ETB 890</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Amber Hour Tartine" data-category="Luminous Beginnings" data-tags="tartine, carrot butter, sourdough">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Toast topped with seasonal vegetables and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Luminous Beginnings</span>
+									<h3>Amber Hour Tartine</h3>
+									<p>Smoked carrot butter, pickled fennel, toasted seeds.</p>
+								</div>
+								<span class="price">ETB 910</span>
+							</figcaption>
+						</figure>
+					</article>
+				</div>
+			</div>
+			<div class="menu-category" data-category="Spotlight Mains">
+				<div class="category-header">
+					<h3>Spotlight Mains</h3>
+					<p>Plates that anchor the evening with contrast and depth.</p>
+				</div>
+				<div class="menu-grid">
+					<article class="menu-card" data-name="Slate-Seared Scallops" data-category="Spotlight Mains" data-tags="scallop, yuzu, seafood">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Smoked beets plated with edible flowers and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Spotlight Mains</span>
+									<h3>Slate-Seared Scallops</h3>
+									<p>Day-boat scallops, yuzu pearls, charcoal salt.</p>
+								</div>
+								<span class="price">ETB 1,460</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Ember-Aged Wagyu" data-category="Spotlight Mains" data-tags="wagyu, ember, smoked soy">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80" alt="Sliced wagyu steak on a dark plate with charred greens">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Spotlight Mains</span>
+									<h3>Ember-Aged Wagyu</h3>
+									<p>Coal-kissed wagyu, smoked soy lacquer, ember greens.</p>
+								</div>
+								<span class="price">ETB 2,350</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Porcini Frame Risotto" data-category="Spotlight Mains" data-tags="risotto, porcini, parmesan">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80" alt="Creamy risotto with mushrooms in a shallow bowl">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Spotlight Mains</span>
+									<h3>Porcini Frame Risotto</h3>
+									<p>Stone-milled rice, roasted porcini, aged parmesan mist.</p>
+								</div>
+								<span class="price">ETB 1,580</span>
+							</figcaption>
+						</figure>
+					</article>
+				</div>
+			</div>
+			<div class="menu-category" data-category="Afterlight Desserts">
+				<div class="category-header">
+					<h3>Afterlight Desserts</h3>
+					<p>Sweet finishes that mirror the glow of the final shot.</p>
+				</div>
+				<div class="menu-grid">
+					<article class="menu-card" data-name="Midnight Mirror" data-category="Afterlight Desserts" data-tags="chocolate, glaze, espresso">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Smoked beets plated with edible flowers and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Afterlight Desserts</span>
+									<h3>Midnight Mirror</h3>
+									<p>62% cacao glaze, espresso crumble, smoked vanilla.</p>
+								</div>
+								<span class="price">ETB 820</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Citrus Silk Pavlova" data-category="Afterlight Desserts" data-tags="pavlova, citrus, meringue">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Smoked beets plated with edible flowers and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Afterlight Desserts</span>
+									<h3>Citrus Silk Pavlova</h3>
+									<p>Roasted citrus curd, crisp meringue, brûléed cream.</p>
+								</div>
+								<span class="price">ETB 790</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Velvet Noir Parfait" data-category="Afterlight Desserts" data-tags="parfait, black sesame, cherry">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=1200&q=80" alt="Layered dessert parfait with dark chocolate and cream">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Afterlight Desserts</span>
+									<h3>Velvet Noir Parfait</h3>
+									<p>Black sesame parfait, cherry lacquer, cocoa nib tuile.</p>
+								</div>
+								<span class="price">ETB 760</span>
+							</figcaption>
+						</figure>
+					</article>
+				</div>
+			</div>
+			<div class="menu-category" data-category="Studio Sips">
+				<div class="category-header">
+					<h3>Studio Sips</h3>
+					<p>Signature pours designed to catch the light between courses.</p>
+				</div>
+				<div class="menu-grid">
+					<article class="menu-card" data-name="Golden Curtain Spritz" data-category="Studio Sips" data-tags="spritz, prosecco, saffron">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=1200&q=80" alt="Sparkling cocktail with citrus twist on a dark background">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Studio Sips</span>
+									<h3>Golden Curtain Spritz</h3>
+									<p>Prosecco, saffron aperitif, smoked orange vapor.</p>
+								</div>
+								<span class="price">ETB 720</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Low-Light Negroni" data-category="Studio Sips" data-tags="negroni, gin, amaro">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Smoked beets plated with edible flowers and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Studio Sips</span>
+									<h3>Low-Light Negroni</h3>
+									<p>Barrel-rested gin, cocoa nib amaro, smoked vermouth.</p>
+								</div>
+								<span class="price">ETB 840</span>
+							</figcaption>
+						</figure>
+					</article>
+					<article class="menu-card" data-name="Soft Focus Tisane" data-category="Studio Sips" data-tags="tisane, chamomile, zero-proof">
+						<figure>
+							<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Smoked beets plated with edible flowers and herbs">
+							<figcaption>
+								<div class="menu-card__text">
+									<span class="menu-card__category">Studio Sips</span>
+									<h3>Soft Focus Tisane</h3>
+									<p>Chamomile bloom, pear essence, smoked honey.</p>
+								</div>
+								<span class="price">ETB 450</span>
+							</figcaption>
+						</figure>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="feature" id="flights">
+			<div class="feature-image" role="presentation" aria-hidden="true"></div>
+			<div class="feature-copy">
+				<span class="eyebrow">Limited Seating</span>
+				<h2>The Studio Flight</h2>
+				<p>Three composed courses served under curated lighting for your table. Capture each dish in perfect focus before the flavor fades.</p>
+				<ul>
+					<li>Golden hour soup pour, saffron veil</li>
+					<li>Charcoal-grilled main, ember-dusted greens</li>
+					<li>Tableside plated dessert, smoked citrus</li>
+				</ul>
+				<p class="note">Available nightly for parties up to four. Reserve 48 hours in advance.</p>
+			</div>
+		</section>
+
+		<section class="details" id="contact">
+			<div>
+				<h2>Visit Focus</h2>
+				<p>We welcome evening walk-ins and reservations for the Studio Flight. Reach out to plan your shoot and supper.</p>
+			</div>
+			<div class="details-grid">
+				<article>
+					<h3>Location</h3>
+					<p>321 Aperture Avenue<br>Portland, OR</p>
+				</article>
+				<article>
+					<h3>Hours</h3>
+					<p>Wednesday – Sunday<br>5:00 pm – 10:00 pm</p>
+				</article>
+				<article>
+					<h3>Reservations</h3>
+					<p><a href="tel:+15035551234">(503) 555-1234</a><br><a href="mailto:hello@focusdining.com">hello@focusdining.com</a></p>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<small>&copy; 2025 Focus Dining Studio. Crafted for the lens and the taste.</small>
+	</footer>
+
+	<script src="js/script.js" defer></script>
+</body>
+</html>
